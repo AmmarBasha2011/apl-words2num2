@@ -1,0 +1,20 @@
+{
+  "name": "words2num2",
+  "package": "words2num2",
+  "version": "1.0.0",
+  "title": "مكتبة words2num2 للغة APL",
+  "description": "مكتبة words2num2 للغة APL. كلمات عربية للغة APL تلف حزمة words2num2.",
+  "entry": "words2num2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "words2num2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "words2num2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-words2num2"
+}
