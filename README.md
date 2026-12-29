@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة words2num2 للغة APL
 
 مكتبة words2num2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `words2num2`.
